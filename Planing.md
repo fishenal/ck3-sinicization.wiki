@@ -1,0 +1,3 @@
+
+1. enhance Han chinese - culture, name, laws ...
+2. add Han dynasties to Europ, sinicization world
